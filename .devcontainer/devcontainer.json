@@ -1,0 +1,5 @@
+{
+  "name": "PHP & MySQL Environment",
+  "image": "mcr.microsoft.com/devcontainers/php:8.2",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mariadb-server && sudo docker-php-ext-install mysqli && sudo service mariadb start"
+}
